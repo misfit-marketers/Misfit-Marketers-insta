@@ -434,16 +434,6 @@
   ],
   "events": [
     {
-      "at": "2026-11-12T02:04:03+00:00",
-      "job": "1. Write a new draft",
-      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
-    },
-    {
-      "at": "2026-11-12T12:36:23+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "It's post time but MARKETINGTIP#11 (Endowment Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
-    },
-    {
       "at": "2026-11-12T13:54:17+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sat 14 Nov. Approve it whenever you're ready."
@@ -832,6 +822,16 @@
       "at": "2026-11-28T20:28:48+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-11-29T08:09:52+00:00",
+      "job": "1. Write a new draft",
+      "text": "Still waiting for your review:\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow"
+    },
+    {
+      "at": "2026-11-29T08:09:52+00:00",
+      "job": "1. Write a new draft",
+      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
     }
   ],
   "app_requests": [
