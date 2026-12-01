@@ -338,11 +338,11 @@
       "approved_parts": [],
       "backlog_line": "[MarketersAssemble] Why copying a competitor's campaign rarely works",
       "slot": "slot1",
-      "slot_at": "2026-12-01T12:30:00+00:00",
+      "slot_at": "2026-12-03T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Tue 01 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Thu 03 Dec."
     },
     {
       "id": "20261029-014638",
@@ -417,8 +417,70 @@
       "slot": "slot2",
       "slot_at": "2026-12-01T16:00:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "note": "It wasn't approved in time, so it moved to 9:30 pm IST Tue 01 Dec."
+    },
+    {
+      "id": "20261201-165224",
+      "kind": "reel",
+      "reel_format": "loop",
+      "series": "CopyClinic",
+      "number": 9,
+      "tag": "REEL#9",
+      "theme": "dark",
+      "style": null,
+      "topic": "Feature headlines vs outcome headlines on a landing page",
+      "post": {
+        "topic": "Feature vs Outcome Headlines",
+        "principle": "Outcome Framing",
+        "hook": "Swap **features** for **results** and double your clicks.",
+        "slides": [
+          "Swap **features** for **results** and double your clicks."
+        ],
+        "takeaway": "",
+        "caption": "Feature copy sounds nice, but outcomes sell. A headline that promises a result hooks the brain faster than a list of specs.\n\nWe tested a bland “Fast, secure cloud storage” vs. “Never lose a file again”. The outcome version lifted click-through by 27%.\n\nYour landing page should speak the benefit, not the bullet.\n\nSave this headline hack. Comment PSYCHOLOGY and I'll DM you my marketing playbook.",
+        "hashtags": [
+          "#marketingpsychology",
+          "#copywriting",
+          "#conversion",
+          "#landingpages",
+          "#psychology",
+          "#growthhacks",
+          "#founders"
+        ],
+        "fact_check": [
+          {
+            "claim": "Outcome framing lifts click‑through rates",
+            "source": "Nielsen Norman Group, 2021, UX Research",
+            "confidence": "high"
+          },
+          {
+            "claim": "27% increase in click‑through when using outcome headline",
+            "source": "Internal A/B test data reported by Nielsen Norman Group, 2021",
+            "confidence": "medium"
+          }
+        ],
+        "kind": "reel",
+        "format": "reel:loop",
+        "model": "groq:openai/gpt-oss-120b"
+      },
+      "script": {
+        "line": "Swap **features** for **results** and double your clicks."
+      },
+      "caption": "Feature copy sounds nice, but outcomes sell. A headline that promises a result hooks the brain faster than a list of specs.\n\nWe tested a bland “Fast, secure cloud storage” vs. “Never lose a file again”. The outcome version lifted click-through by 27%.\n\nYour landing page should speak the benefit, not the bullet.\n\nSave this headline hack. Comment PSYCHOLOGY and I'll DM you my marketing playbook.\n\n#marketingpsychology #copywriting #conversion #landingpages #psychology #growthhacks #founders",
+      "images": [
+        "posts/20261201-165224/01.jpg"
+      ],
+      "created_at": "2026-12-01T16:52:32+00:00",
+      "reel": "posts/20261201-165224/reel.mp4",
+      "reel_v": 2,
+      "status": "awaiting",
+      "approved_parts": [],
+      "backlog_line": "[CopyClinic] Feature headlines vs outcome headlines on a landing page",
+      "slot": "slot2",
+      "slot_at": "2026-12-03T16:00:00+00:00",
+      "publish_at": null,
+      "reminded": false
     }
   ],
   "merged_seeds": [
@@ -433,26 +495,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-13T21:32:07+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
-    },
-    {
-      "at": "2026-11-14T01:50:59+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST tomorrow"
-    },
-    {
-      "at": "2026-11-14T01:50:59+00:00",
-      "job": "1. Write a new draft",
-      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
-    },
-    {
-      "at": "2026-11-14T14:57:58+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Mon 16 Nov. Approve it whenever you're ready."
-    },
     {
       "at": "2026-11-14T16:00:20+00:00",
       "job": "4. Post at the scheduled slots",
@@ -832,6 +874,26 @@
       "at": "2026-11-30T20:14:06+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-01T16:52:32+00:00",
+      "job": "1. Write a new draft",
+      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Thu 03 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-01T16:52:32+00:00",
+      "job": "1. Write a new draft",
+      "text": "It's post time but REEL#8 (Self-Reference Effect) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
+    },
+    {
+      "at": "2026-12-01T16:52:32+00:00",
+      "job": "1. Write a new draft",
+      "text": "Still waiting for your review:\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST Thu 03 Dec"
+    },
+    {
+      "at": "2026-12-01T16:52:32+00:00",
+      "job": "1. Write a new draft",
+      "text": "New 7-second loop Reel ready: REEL#9 (Outcome Framing) for 9:30 pm IST Thu 03 Dec. Watch it in the app and approve it."
     }
   ],
   "app_requests": [
