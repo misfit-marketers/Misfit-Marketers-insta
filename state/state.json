@@ -415,10 +415,10 @@
       "approved_parts": [],
       "backlog_line": "[BrandBreakdown] Spotify Wrapped: why people happily advertise Spotify for free every December",
       "slot": "slot2",
-      "slot_at": "2026-12-04T16:00:00+00:00",
+      "slot_at": "2026-12-07T16:00:00+00:00",
       "publish_at": null,
       "reminded": false,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 04 Dec."
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Mon 07 Dec."
     },
     {
       "id": "20261201-165224",
@@ -496,11 +496,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-17T08:41:35+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow"
-    },
     {
       "at": "2026-11-17T08:41:35+00:00",
       "job": "1. Write a new draft",
@@ -895,6 +890,11 @@
       "at": "2026-12-04T15:45:40+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sun 06 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-04T22:46:17+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST Mon 07 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1263,9 +1263,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-04T15:45:39+00:00"
+    "updated_at": "2026-12-04T22:46:16+00:00"
   },
-  "stats_checked_at": "2026-12-04T15:45:39+00:00",
+  "stats_checked_at": "2026-12-04T22:46:16+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
