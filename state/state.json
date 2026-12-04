@@ -138,11 +138,11 @@
       "approved_parts": [],
       "backlog_line": "The endowment effect: why free trials and \"try at home\" work",
       "slot": "slot1",
-      "slot_at": "2026-12-04T12:30:00+00:00",
+      "slot_at": "2026-12-06T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST tomorrow."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Sun 06 Dec."
     },
     {
       "id": "20261028-014405",
@@ -496,11 +496,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-16T18:54:24+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
-    },
     {
       "at": "2026-11-17T08:41:35+00:00",
       "job": "1. Write a new draft",
@@ -895,6 +890,11 @@
       "at": "2026-12-04T01:37:32+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-04T15:45:40+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sun 06 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1263,9 +1263,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-04T06:57:39+00:00"
+    "updated_at": "2026-12-04T15:45:39+00:00"
   },
-  "stats_checked_at": "2026-12-04T06:57:43+00:00",
+  "stats_checked_at": "2026-12-04T15:45:39+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
