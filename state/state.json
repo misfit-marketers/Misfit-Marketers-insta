@@ -1263,9 +1263,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-08T20:45:34+00:00"
+    "updated_at": "2026-12-09T05:10:50+00:00"
   },
-  "stats_checked_at": "2026-12-08T20:45:34+00:00",
+  "stats_checked_at": "2026-12-09T05:10:52+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
@@ -2091,6 +2091,23 @@
       }
     },
     "2026-12-08": {
+      "reach": {
+        "total": 0
+      },
+      "views": {
+        "total": 0
+      },
+      "accounts_engaged": {
+        "total": 0
+      },
+      "total_interactions": {
+        "total": 0
+      },
+      "profile_links_taps": {
+        "total": 0
+      }
+    },
+    "2026-12-09": {
       "reach": {
         "total": 0
       },
