@@ -138,11 +138,11 @@
       "approved_parts": [],
       "backlog_line": "The endowment effect: why free trials and \"try at home\" work",
       "slot": "slot1",
-      "slot_at": "2026-12-10T12:30:00+00:00",
+      "slot_at": "2026-12-13T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST tomorrow."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Sun 13 Dec."
     },
     {
       "id": "20261028-014405",
@@ -622,21 +622,6 @@
   ],
   "events": [
     {
-      "at": "2026-11-21T16:27:40+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Mon 23 Nov. Approve it whenever you're ready."
-    },
-    {
-      "at": "2026-11-21T16:27:40+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "It's post time but REEL#8 (Self-Reference Effect) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
-    },
-    {
-      "at": "2026-11-21T21:49:12+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
-    },
-    {
       "at": "2026-11-22T07:38:56+00:00",
       "job": "1. Write a new draft",
       "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST tomorrow"
@@ -1020,6 +1005,21 @@
       "at": "2026-12-09T18:55:25+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Sat 12 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-10T14:57:04+00:00",
+      "job": "1. Write a new draft",
+      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sun 13 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-10T14:57:04+00:00",
+      "job": "1. Write a new draft",
+      "text": "Still waiting for your review:\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST Sat 12 Dec\n• REEL#9 (Outcome Framing) for 9:30 pm IST Sat 12 Dec\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST Sun 13 Dec"
+    },
+    {
+      "at": "2026-12-10T14:57:04+00:00",
+      "job": "1. Write a new draft",
+      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
     }
   ],
   "app_requests": [
