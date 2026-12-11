@@ -224,7 +224,7 @@
       "slot": "slot2",
       "slot_at": "2026-12-11T16:00:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 11 Dec."
     },
     {
@@ -623,11 +623,6 @@
   ],
   "events": [
     {
-      "at": "2026-11-22T22:09:52+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST tomorrow. Approve it whenever you're ready."
-    },
-    {
       "at": "2026-11-23T08:27:06+00:00",
       "job": "1. Write a new draft",
       "text": "Still waiting for your review:\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow"
@@ -1021,6 +1016,11 @@
       "at": "2026-12-11T15:58:36+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-11T17:04:48+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "It's post time but REEL#7 (Automation reduces friction) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-11T01:30:01+00:00"
+    "updated_at": "2026-12-11T17:04:45+00:00"
   },
-  "stats_checked_at": "2026-12-11T01:30:02+00:00",
+  "stats_checked_at": "2026-12-11T17:04:46+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
@@ -2286,7 +2286,7 @@
     }
   },
   "audience": {
-    "updated_at": "2026-12-04T06:57:43+00:00"
+    "updated_at": "2026-12-11T17:04:46+00:00"
   },
   "slot_settings": [
     {
