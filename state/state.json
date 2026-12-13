@@ -478,10 +478,10 @@
       "approved_parts": [],
       "backlog_line": "[CopyClinic] Feature headlines vs outcome headlines on a landing page",
       "slot": "slot2",
-      "slot_at": "2026-12-12T16:00:00+00:00",
+      "slot_at": "2026-12-15T16:00:00+00:00",
       "publish_at": null,
       "reminded": false,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Sat 12 Dec."
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Tue 15 Dec."
     },
     {
       "id": "20261209-121117",
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-24T10:34:39+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST tomorrow"
-    },
     {
       "at": "2026-11-24T10:34:39+00:00",
       "job": "1. Write a new draft",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-12T15:13:39+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-13T00:39:37+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Tue 15 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-12T08:43:39+00:00"
+    "updated_at": "2026-12-13T00:39:35+00:00"
   },
-  "stats_checked_at": "2026-12-12T08:43:40+00:00",
+  "stats_checked_at": "2026-12-13T00:39:37+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
@@ -2285,6 +2285,23 @@
       }
     },
     "2026-12-12": {
+      "reach": {
+        "total": 0
+      },
+      "views": {
+        "total": 0
+      },
+      "accounts_engaged": {
+        "total": 0
+      },
+      "total_interactions": {
+        "total": 0
+      },
+      "profile_links_taps": {
+        "total": 0
+      }
+    },
+    "2026-12-13": {
       "reach": {
         "total": 0
       },
