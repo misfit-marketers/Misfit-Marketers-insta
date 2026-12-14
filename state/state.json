@@ -603,11 +603,11 @@
       "approved_parts": [],
       "backlog_line": "[MythOrMagic] \"Free always wins\": the zero-price effect",
       "slot": "slot1",
-      "slot_at": "2026-12-14T12:30:00+00:00",
+      "slot_at": "2026-12-17T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Mon 14 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Thu 17 Dec."
     }
   ],
   "merged_seeds": [
@@ -622,21 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-25T09:24:47+00:00",
-      "job": "1. Write a new draft",
-      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
-    },
-    {
-      "at": "2026-11-25T13:30:19+00:00",
-      "job": "4. Post at the scheduled slots",
-      "text": "It's post time but MARKETERSASSEMBLE#3 (Mere Exposure Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
-    },
-    {
-      "at": "2026-11-25T20:38:47+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST tomorrow. Approve it whenever you're ready."
-    },
     {
       "at": "2026-11-25T20:38:47+00:00",
       "job": "2. Check Telegram for approvals",
@@ -1021,6 +1006,21 @@
       "at": "2026-12-14T04:48:55+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST Wed 16 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-14T15:03:25+00:00",
+      "job": "1. Write a new draft",
+      "text": "MYTHORMAGIC#3 (Zero‑price effect) wasn't approved in time, so it moved to 6:00 pm IST Thu 17 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-14T15:03:25+00:00",
+      "job": "1. Write a new draft",
+      "text": "Still waiting for your review:\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#9 (Outcome Framing) for 9:30 pm IST tomorrow\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST Wed 16 Dec\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST Wed 16 Dec\n• MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST Thu 17 Dec"
+    },
+    {
+      "at": "2026-12-14T15:03:25+00:00",
+      "job": "1. Write a new draft",
+      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
     }
   ],
   "app_requests": [
