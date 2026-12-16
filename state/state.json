@@ -140,7 +140,7 @@
       "slot": "slot1",
       "slot_at": "2026-12-16T12:30:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "msg_ids": [],
       "note": "It wasn't approved in time, so it moved to 6:00 pm IST Wed 16 Dec."
     },
@@ -623,11 +623,6 @@
   ],
   "events": [
     {
-      "at": "2026-11-27T13:12:49+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "It's post time but MARKETERSASSEMBLE#3 (Mere Exposure Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
-    },
-    {
       "at": "2026-11-27T16:00:17+00:00",
       "job": "4. Post at the scheduled slots",
       "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Sun 29 Nov. Approve it whenever you're ready."
@@ -1021,6 +1016,11 @@
       "at": "2026-12-16T11:59:24+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-16T13:30:17+00:00",
+      "job": "4. Post at the scheduled slots",
+      "text": "It's post time but MARKETINGTIP#11 (Endowment Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-16T07:31:03+00:00"
+    "updated_at": "2026-12-16T13:30:16+00:00"
   },
-  "stats_checked_at": "2026-12-16T07:31:04+00:00",
+  "stats_checked_at": "2026-12-16T13:30:16+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
