@@ -478,10 +478,10 @@
       "approved_parts": [],
       "backlog_line": "[CopyClinic] Feature headlines vs outcome headlines on a landing page",
       "slot": "slot2",
-      "slot_at": "2026-12-18T16:00:00+00:00",
+      "slot_at": "2026-12-21T16:00:00+00:00",
       "publish_at": null,
       "reminded": false,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 18 Dec."
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Mon 21 Dec."
     },
     {
       "id": "20261209-121117",
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-29T17:59:27+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST Tue 01 Dec. Approve it whenever you're ready."
-    },
     {
       "at": "2026-11-30T09:16:36+00:00",
       "job": "1. Write a new draft",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-18T13:47:55+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Mon 21 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-18T18:27:50+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Mon 21 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-18T13:47:54+00:00"
+    "updated_at": "2026-12-18T18:27:48+00:00"
   },
-  "stats_checked_at": "2026-12-18T13:47:54+00:00",
+  "stats_checked_at": "2026-12-18T18:27:49+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
@@ -2399,7 +2399,7 @@
     }
   },
   "audience": {
-    "updated_at": "2026-12-11T17:04:46+00:00"
+    "updated_at": "2026-12-18T18:27:49+00:00"
   },
   "slot_settings": [
     {
