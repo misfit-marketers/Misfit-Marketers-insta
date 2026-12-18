@@ -338,11 +338,11 @@
       "approved_parts": [],
       "backlog_line": "[MarketersAssemble] Why copying a competitor's campaign rarely works",
       "slot": "slot1",
-      "slot_at": "2026-12-18T12:30:00+00:00",
+      "slot_at": "2026-12-21T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Fri 18 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Mon 21 Dec."
     },
     {
       "id": "20261029-014638",
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-11-29T17:59:27+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Tue 01 Dec. Approve it whenever you're ready."
-    },
     {
       "at": "2026-11-29T17:59:27+00:00",
       "job": "2. Check Telegram for approvals",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-18T06:03:30+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-18T13:47:55+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Mon 21 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 89,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-18T07:07:28+00:00"
+    "updated_at": "2026-12-18T13:47:54+00:00"
   },
-  "stats_checked_at": "2026-12-18T07:07:28+00:00",
+  "stats_checked_at": "2026-12-18T13:47:54+00:00",
   "account_daily": {
     "2026-10-22": {
       "reach": {
