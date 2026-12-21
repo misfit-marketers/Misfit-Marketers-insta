@@ -465,7 +465,7 @@
       "profile_visits": 0,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:17+00:00"
+      "updated_at": "2026-12-21T22:54:39+00:00"
     },
     "reel_stats": {
       "views": 10,
@@ -477,7 +477,7 @@
       "total_interactions": 7,
       "ig_reels_avg_watch_time": 10423,
       "ig_reels_video_view_total_time": 72961,
-      "updated_at": "2026-12-20T18:20:18+00:00"
+      "updated_at": "2026-12-21T22:54:40+00:00"
     }
   },
   {
@@ -505,7 +505,7 @@
       "total_interactions": 7,
       "ig_reels_avg_watch_time": 7948,
       "ig_reels_video_view_total_time": 47690,
-      "updated_at": "2026-12-20T18:20:19+00:00"
+      "updated_at": "2026-12-21T22:54:41+00:00"
     }
   },
   {
@@ -533,7 +533,7 @@
       "profile_visits": 0,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:20+00:00"
+      "updated_at": "2026-12-21T22:54:43+00:00"
     }
   },
   {
@@ -553,7 +553,7 @@
     "reel_format": "stock",
     "stats": {
       "note": "insights permission missing",
-      "updated_at": "2026-12-20T18:20:20+00:00"
+      "updated_at": "2026-12-21T22:54:43+00:00"
     }
   },
   {
@@ -583,7 +583,7 @@
       "profile_visits": 1,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:21+00:00"
+      "updated_at": "2026-12-21T22:54:44+00:00"
     },
     "reel_stats": {
       "views": 5,
@@ -595,7 +595,7 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 12203,
       "ig_reels_video_view_total_time": 61018,
-      "updated_at": "2026-12-20T18:20:22+00:00"
+      "updated_at": "2026-12-21T22:54:45+00:00"
     }
   },
   {
@@ -623,7 +623,7 @@
       "total_interactions": 5,
       "ig_reels_avg_watch_time": 9619,
       "ig_reels_video_view_total_time": 57719,
-      "updated_at": "2026-12-20T18:20:23+00:00"
+      "updated_at": "2026-12-21T22:54:46+00:00"
     }
   },
   {
@@ -653,7 +653,7 @@
       "profile_visits": 1,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:24+00:00"
+      "updated_at": "2026-12-21T22:54:47+00:00"
     },
     "reel_stats": {
       "views": 9,
@@ -665,7 +665,7 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 7846,
       "ig_reels_video_view_total_time": 39234,
-      "updated_at": "2026-12-20T18:20:25+00:00"
+      "updated_at": "2026-12-21T22:54:48+00:00"
     }
   },
   {
@@ -693,7 +693,7 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 14520,
       "ig_reels_video_view_total_time": 43562,
-      "updated_at": "2026-12-20T18:20:26+00:00"
+      "updated_at": "2026-12-21T22:54:49+00:00"
     }
   },
   {
@@ -723,7 +723,7 @@
       "profile_visits": 0,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:27+00:00"
+      "updated_at": "2026-12-21T22:54:51+00:00"
     },
     "reel_stats": {
       "views": 3,
@@ -735,7 +735,7 @@
       "total_interactions": 0,
       "ig_reels_avg_watch_time": 2184,
       "ig_reels_video_view_total_time": 6553,
-      "updated_at": "2026-12-20T18:20:27+00:00"
+      "updated_at": "2026-12-21T22:54:52+00:00"
     }
   },
   {
@@ -763,7 +763,7 @@
       "total_interactions": 6,
       "ig_reels_avg_watch_time": 4982,
       "ig_reels_video_view_total_time": 244156,
-      "updated_at": "2026-12-20T18:20:29+00:00"
+      "updated_at": "2026-12-21T22:54:53+00:00"
     }
   },
   {
@@ -793,7 +793,7 @@
       "profile_visits": 0,
       "follows": 0,
       "profile_activity": 0,
-      "updated_at": "2026-12-20T18:20:30+00:00"
+      "updated_at": "2026-12-21T22:54:54+00:00"
     },
     "reel_stats": {
       "views": 3,
@@ -805,7 +805,7 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 7037,
       "ig_reels_video_view_total_time": 21111,
-      "updated_at": "2026-12-20T18:20:31+00:00"
+      "updated_at": "2026-12-21T22:54:56+00:00"
     }
   },
   {
@@ -833,7 +833,7 @@
       "total_interactions": 4,
       "ig_reels_avg_watch_time": 15594,
       "ig_reels_video_view_total_time": 77974,
-      "updated_at": "2026-12-20T18:20:31+00:00"
+      "updated_at": "2026-12-21T22:54:57+00:00"
     }
   }
 ]
