@@ -224,7 +224,7 @@
       "slot": "slot2",
       "slot_at": "2026-12-23T16:00:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "note": "It wasn't approved in time, so it moved to 9:30 pm IST Wed 23 Dec."
     },
     {
@@ -603,11 +603,11 @@
       "approved_parts": [],
       "backlog_line": "[MythOrMagic] \"Free always wins\": the zero-price effect",
       "slot": "slot1",
-      "slot_at": "2026-12-23T12:30:00+00:00",
+      "slot_at": "2026-12-26T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Wed 23 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Sat 26 Dec."
     }
   ],
   "merged_seeds": [
@@ -622,16 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-05T13:05:25+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "It's post time but MARKETERSASSEMBLE#3 (Mere Exposure Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
-    },
-    {
-      "at": "2026-12-05T21:17:05+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST tomorrow. Approve it whenever you're ready."
-    },
     {
       "at": "2026-12-05T21:17:05+00:00",
       "job": "2. Check Telegram for approvals",
@@ -1021,6 +1011,16 @@
       "at": "2026-12-23T06:47:02+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-23T16:00:21+00:00",
+      "job": "4. Post at the scheduled slots",
+      "text": "MYTHORMAGIC#3 (Zero‑price effect) wasn't approved in time, so it moved to 6:00 pm IST Sat 26 Dec. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-23T16:00:21+00:00",
+      "job": "4. Post at the scheduled slots",
+      "text": "It's post time but REEL#7 (Automation reduces friction) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-23T09:14:33+00:00"
+    "updated_at": "2026-12-23T16:00:20+00:00"
   },
-  "stats_checked_at": "2026-12-23T09:14:33+00:00",
+  "stats_checked_at": "2026-12-23T16:00:20+00:00",
   "account_daily": {
     "2026-10-25": {
       "reach": {
