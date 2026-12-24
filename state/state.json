@@ -478,10 +478,10 @@
       "approved_parts": [],
       "backlog_line": "[CopyClinic] Feature headlines vs outcome headlines on a landing page",
       "slot": "slot2",
-      "slot_at": "2026-12-24T16:00:00+00:00",
+      "slot_at": "2026-12-27T16:00:00+00:00",
       "publish_at": null,
-      "reminded": true,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Thu 24 Dec."
+      "reminded": false,
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Sun 27 Dec."
     },
     {
       "id": "20261209-121117",
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-07T09:15:20+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow\n• REEL#9 (Outcome Framing) for 9:30 pm IST Wed 09 Dec"
-    },
     {
       "at": "2026-12-07T09:15:20+00:00",
       "job": "1. Write a new draft",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-24T17:00:22+00:00",
       "job": "4. Post at the scheduled slots",
       "text": "It's post time but REEL#9 (Outcome Framing) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
+    },
+    {
+      "at": "2026-12-24T20:55:30+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Sun 27 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-24T15:52:22+00:00"
+    "updated_at": "2026-12-24T20:55:29+00:00"
   },
-  "stats_checked_at": "2026-12-24T15:52:22+00:00",
+  "stats_checked_at": "2026-12-24T20:55:29+00:00",
   "account_daily": {
     "2026-10-26": {
       "reach": {
