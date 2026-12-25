@@ -415,10 +415,10 @@
       "approved_parts": [],
       "backlog_line": "[BrandBreakdown] Spotify Wrapped: why people happily advertise Spotify for free every December",
       "slot": "slot2",
-      "slot_at": "2026-12-25T16:00:00+00:00",
+      "slot_at": "2026-12-28T16:00:00+00:00",
       "publish_at": null,
-      "reminded": true,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 25 Dec."
+      "reminded": false,
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Mon 28 Dec."
     },
     {
       "id": "20261201-165224",
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-08T20:45:35+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST tomorrow. Approve it whenever you're ready."
-    },
     {
       "at": "2026-12-08T20:45:35+00:00",
       "job": "2. Check Telegram for approvals",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-25T17:00:21+00:00",
       "job": "4. Post at the scheduled slots",
       "text": "It's post time but REEL#8 (Self-Reference Effect) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
+    },
+    {
+      "at": "2026-12-25T20:33:03+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST Mon 28 Dec. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-25T15:11:12+00:00"
+    "updated_at": "2026-12-25T20:33:01+00:00"
   },
-  "stats_checked_at": "2026-12-25T15:11:12+00:00",
+  "stats_checked_at": "2026-12-25T20:33:02+00:00",
   "account_daily": {
     "2026-10-27": {
       "reach": {
@@ -2423,7 +2423,7 @@
     }
   },
   "audience": {
-    "updated_at": "2026-12-18T18:27:49+00:00"
+    "updated_at": "2026-12-25T20:33:02+00:00"
   },
   "slot_settings": [
     {
