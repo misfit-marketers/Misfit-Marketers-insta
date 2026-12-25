@@ -623,11 +623,6 @@
   ],
   "events": [
     {
-      "at": "2026-12-07T23:24:43+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#8 (Self-Reference Effect) wasn't approved in time, so it moved to 9:30 pm IST Thu 10 Dec. Approve it whenever you're ready."
-    },
-    {
       "at": "2026-12-08T11:30:08+00:00",
       "job": "1. Write a new draft",
       "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#9 (Outcome Framing) for 9:30 pm IST tomorrow\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST Thu 10 Dec"
@@ -1021,6 +1016,11 @@
       "at": "2026-12-25T07:14:38+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-25T15:11:13+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "Something went wrong (check):\n('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-25T07:38:40+00:00"
+    "updated_at": "2026-12-25T15:11:12+00:00"
   },
-  "stats_checked_at": "2026-12-25T07:38:40+00:00",
+  "stats_checked_at": "2026-12-25T15:11:12+00:00",
   "account_daily": {
     "2026-10-27": {
       "reach": {
