@@ -605,7 +605,7 @@
       "slot": "slot1",
       "slot_at": "2026-12-26T12:30:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "msg_ids": [],
       "note": "It wasn't approved in time, so it moved to 6:00 pm IST Sat 26 Dec."
     }
@@ -622,11 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-09T12:11:50+00:00",
-      "job": "1. Write a new draft",
-      "text": "New draft ready for review: MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST Fri 11 Dec"
-    },
     {
       "at": "2026-12-09T18:55:25+00:00",
       "job": "2. Check Telegram for approvals",
@@ -1021,6 +1016,11 @@
       "at": "2026-12-26T06:53:15+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-26T13:38:47+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "It's post time but MYTHORMAGIC#3 (Zero‑price effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-26T06:31:39+00:00"
+    "updated_at": "2026-12-26T13:38:47+00:00"
   },
-  "stats_checked_at": "2026-12-26T06:31:39+00:00",
+  "stats_checked_at": "2026-12-26T13:38:47+00:00",
   "account_daily": {
     "2026-10-28": {
       "reach": {
