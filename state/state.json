@@ -222,10 +222,10 @@
       "approved_parts": [],
       "backlog_line": "[Autopilot] The 3-step funnel you can automate in an afternoon",
       "slot": "slot2",
-      "slot_at": "2026-12-29T16:00:00+00:00",
+      "slot_at": "2027-01-01T16:00:00+00:00",
       "publish_at": null,
       "reminded": false,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Tue 29 Dec."
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 01 Jan."
     },
     {
       "id": "20261029-014617",
@@ -603,11 +603,11 @@
       "approved_parts": [],
       "backlog_line": "[MythOrMagic] \"Free always wins\": the zero-price effect",
       "slot": "slot1",
-      "slot_at": "2026-12-29T12:30:00+00:00",
+      "slot_at": "2027-01-01T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Tue 29 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Fri 01 Jan."
     }
   ],
   "merged_seeds": [
@@ -622,16 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-13T00:39:37+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Tue 15 Dec. Approve it whenever you're ready."
-    },
-    {
-      "at": "2026-12-13T13:52:54+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Wed 16 Dec. Approve it whenever you're ready."
-    },
     {
       "at": "2026-12-13T13:59:58+00:00",
       "job": "1. Write a new draft",
@@ -1021,6 +1011,16 @@
       "at": "2026-12-29T07:49:26+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-29T19:02:40+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "MYTHORMAGIC#3 (Zero‑price effect) wasn't approved in time, so it moved to 6:00 pm IST Fri 01 Jan. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-29T19:02:40+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST Fri 01 Jan. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-29T11:31:50+00:00"
+    "updated_at": "2026-12-29T19:02:39+00:00"
   },
-  "stats_checked_at": "2026-12-29T11:31:50+00:00",
+  "stats_checked_at": "2026-12-29T19:02:39+00:00",
   "account_daily": {
     "2026-10-31": {
       "reach": {
