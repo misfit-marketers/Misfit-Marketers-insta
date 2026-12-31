@@ -623,16 +623,6 @@
   ],
   "events": [
     {
-      "at": "2026-12-14T15:03:25+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• REEL#7 (Automation reduces friction) for 9:30 pm IST today\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST tomorrow\n• REEL#9 (Outcome Framing) for 9:30 pm IST tomorrow\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST Wed 16 Dec\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST Wed 16 Dec\n• MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST Thu 17 Dec"
-    },
-    {
-      "at": "2026-12-14T15:03:25+00:00",
-      "job": "1. Write a new draft",
-      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
-    },
-    {
       "at": "2026-12-14T21:41:57+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST Thu 17 Dec. Approve it whenever you're ready."
@@ -1021,6 +1011,16 @@
       "at": "2026-12-30T21:08:55+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#9 (Outcome Framing) wasn't approved in time, so it moved to 9:30 pm IST Sat 02 Jan. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-31T07:34:37+00:00",
+      "job": "1. Write a new draft",
+      "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST Sat 02 Jan\n• REEL#9 (Outcome Framing) for 9:30 pm IST Sat 02 Jan"
+    },
+    {
+      "at": "2026-12-31T07:34:37+00:00",
+      "job": "1. Write a new draft",
+      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
     }
   ],
   "app_requests": [
