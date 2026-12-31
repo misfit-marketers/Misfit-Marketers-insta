@@ -138,11 +138,11 @@
       "approved_parts": [],
       "backlog_line": "The endowment effect: why free trials and \"try at home\" work",
       "slot": "slot1",
-      "slot_at": "2026-12-31T12:30:00+00:00",
+      "slot_at": "2027-01-03T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Thu 31 Dec."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Sun 03 Jan."
     },
     {
       "id": "20261028-014405",
@@ -417,7 +417,7 @@
       "slot": "slot2",
       "slot_at": "2026-12-31T16:00:00+00:00",
       "publish_at": null,
-      "reminded": false,
+      "reminded": true,
       "note": "It wasn't approved in time, so it moved to 9:30 pm IST Thu 31 Dec."
     },
     {
@@ -622,16 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-14T21:41:57+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST Thu 17 Dec. Approve it whenever you're ready."
-    },
-    {
-      "at": "2026-12-15T15:45:43+00:00",
-      "job": "2. Check Telegram for approvals",
-      "text": "MARKETERSASSEMBLE#3 (Mere Exposure Effect) wasn't approved in time, so it moved to 6:00 pm IST Fri 18 Dec. Approve it whenever you're ready."
-    },
     {
       "at": "2026-12-15T19:55:39+00:00",
       "job": "1. Write a new draft",
@@ -1021,6 +1011,16 @@
       "at": "2026-12-31T07:34:37+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2026-12-31T16:00:38+00:00",
+      "job": "4. Post at the scheduled slots",
+      "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sun 03 Jan. Approve it whenever you're ready."
+    },
+    {
+      "at": "2026-12-31T16:00:38+00:00",
+      "job": "4. Post at the scheduled slots",
+      "text": "It's post time but REEL#8 (Self-Reference Effect) isn't approved yet. Approve it and it goes live at 10:30 pm IST instead."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2026-12-31T08:36:55+00:00"
+    "updated_at": "2026-12-31T16:00:37+00:00"
   },
-  "stats_checked_at": "2026-12-31T08:36:55+00:00",
+  "stats_checked_at": "2026-12-31T16:00:37+00:00",
   "account_daily": {
     "2026-11-02": {
       "reach": {
