@@ -222,10 +222,10 @@
       "approved_parts": [],
       "backlog_line": "[Autopilot] The 3-step funnel you can automate in an afternoon",
       "slot": "slot2",
-      "slot_at": "2027-01-01T16:00:00+00:00",
+      "slot_at": "2027-01-04T16:00:00+00:00",
       "publish_at": null,
       "reminded": false,
-      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Fri 01 Jan."
+      "note": "It wasn't approved in time, so it moved to 9:30 pm IST Mon 04 Jan."
     },
     {
       "id": "20261029-014617",
@@ -603,11 +603,11 @@
       "approved_parts": [],
       "backlog_line": "[MythOrMagic] \"Free always wins\": the zero-price effect",
       "slot": "slot1",
-      "slot_at": "2027-01-01T12:30:00+00:00",
+      "slot_at": "2027-01-04T12:30:00+00:00",
       "publish_at": null,
       "reminded": false,
       "msg_ids": [],
-      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Fri 01 Jan."
+      "note": "It wasn't approved in time, so it moved to 6:00 pm IST Mon 04 Jan."
     }
   ],
   "merged_seeds": [
@@ -622,16 +622,6 @@
     825911675
   ],
   "events": [
-    {
-      "at": "2026-12-16T11:59:24+00:00",
-      "job": "1. Write a new draft",
-      "text": "Still waiting for your review:\n• MARKETINGTIP#11 (Endowment Effect) for 6:00 pm IST today\n• REEL#8 (Self-Reference Effect) for 9:30 pm IST today\n• MYTHORMAGIC#3 (Zero‑price effect) for 6:00 pm IST tomorrow\n• REEL#7 (Automation reduces friction) for 9:30 pm IST tomorrow\n• MARKETERSASSEMBLE#3 (Mere Exposure Effect) for 6:00 pm IST Fri 18 Dec\n• REEL#9 (Outcome Framing) for 9:30 pm IST Fri 18 Dec"
-    },
-    {
-      "at": "2026-12-16T11:59:24+00:00",
-      "job": "1. Write a new draft",
-      "text": "Every upcoming slot already has a draft, so I didn't write new ones."
-    },
     {
       "at": "2026-12-16T13:30:17+00:00",
       "job": "4. Post at the scheduled slots",
@@ -1021,6 +1011,16 @@
       "at": "2027-01-01T07:47:27+00:00",
       "job": "1. Write a new draft",
       "text": "Every upcoming slot already has a draft, so I didn't write new ones."
+    },
+    {
+      "at": "2027-01-01T18:35:26+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "MYTHORMAGIC#3 (Zero‑price effect) wasn't approved in time, so it moved to 6:00 pm IST Mon 04 Jan. Approve it whenever you're ready."
+    },
+    {
+      "at": "2027-01-01T18:35:26+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST Mon 04 Jan. Approve it whenever you're ready."
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2027-01-01T10:49:28+00:00"
+    "updated_at": "2027-01-01T18:35:25+00:00"
   },
-  "stats_checked_at": "2027-01-01T10:49:28+00:00",
+  "stats_checked_at": "2027-01-01T18:35:25+00:00",
   "account_daily": {
     "2026-11-03": {
       "reach": {
