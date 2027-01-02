@@ -623,11 +623,6 @@
   ],
   "events": [
     {
-      "at": "2026-12-16T13:30:17+00:00",
-      "job": "4. Post at the scheduled slots",
-      "text": "It's post time but MARKETINGTIP#11 (Endowment Effect) isn't approved yet. Approve it and it goes live at 7:00 pm IST instead."
-    },
-    {
       "at": "2026-12-16T18:18:11+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "MARKETINGTIP#11 (Endowment Effect) wasn't approved in time, so it moved to 6:00 pm IST Sat 19 Dec. Approve it whenever you're ready."
@@ -1021,6 +1016,11 @@
       "at": "2027-01-01T18:35:26+00:00",
       "job": "2. Check Telegram for approvals",
       "text": "REEL#7 (Automation reduces friction) wasn't approved in time, so it moved to 9:30 pm IST Mon 04 Jan. Approve it whenever you're ready."
+    },
+    {
+      "at": "2027-01-02T06:02:46+00:00",
+      "job": "2. Check Telegram for approvals",
+      "text": "Something went wrong (check):\n('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     }
   ],
   "app_requests": [
@@ -1389,9 +1389,9 @@
     "followers": 88,
     "posts": 29,
     "username": "misfit_marketers",
-    "updated_at": "2027-01-02T00:09:44+00:00"
+    "updated_at": "2027-01-02T06:02:43+00:00"
   },
-  "stats_checked_at": "2027-01-02T00:09:46+00:00",
+  "stats_checked_at": "2027-01-02T06:02:43+00:00",
   "account_daily": {
     "2026-11-04": {
       "reach": {
